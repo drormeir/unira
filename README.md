@@ -1,2 +1,1 @@
-# unira
-UniRA - Unified Array
+# UniRA - Unified Array
